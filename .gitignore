@@ -6,7 +6,7 @@ tsconfig.tsbuildinfo
 .env.local
 .env*.local
 # 服务器运行时数据（SQLite 数据库、上传的剪贴板图片等），需要单独备份
-data/
+/data/
 *.db
 *.db-wal
 *.db-shm

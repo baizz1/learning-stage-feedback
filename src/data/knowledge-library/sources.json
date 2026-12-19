@@ -1,0 +1,52 @@
+{
+  "collectedAt": "2026-11-28",
+  "note": "以下为整理素材时查阅的公开资料。多数为第三方整理文章，已与教材目录和学科常识交叉核对；正式使用前仍需学科老师审核。",
+  "sources": {
+    "MATH-TOC-1": { "title": "普通高中《数学》（共5册）课本目录（人教A版）", "url": "https://zhuanlan.zhihu.com/p/1922558149430317356" },
+    "MATH-TOC-2": { "title": "人教版高一必修第一册数学(A版)电子课本", "url": "http://www.dzkbw.com/books/rjb/shuxue/gzabx1/" },
+    "MATH-TOC-3": { "title": "普通高中教科书·数学（A版）必修第二册（PDF，含前言章节说明）", "url": "https://litongjava.github.io/china_high_school_math_people_teach_a_version_pdf/高中人教A版教材-2019/普通高中教科书·数学（A版）必修第二册.pdf" },
+    "MATH-ERR-1": { "title": "高一数学第一次月考考点集合七大易错点", "url": "https://zhuanlan.zhihu.com/p/85869411" },
+    "MATH-ERR-2": { "title": "高中数学必修一~必修五难点易错点合集", "url": "https://zhuanlan.zhihu.com/p/245121269" },
+    "MATH-ERR-3": { "title": "高中数学易错知识点整理（北京高考在线）", "url": "https://www.gaokzx.com/c/202401/90085.html" },
+
+    "PHY-TOC-1": { "title": "新人教版高中物理必修第一册课本教材目录", "url": "http://www.99keben.com/renjiaoban/3168.html" },
+    "PHY-TOC-2": { "title": "普通高中教科书·物理必修第二册（PDF）", "url": "https://litongjava.github.io/china_school_physics_pep_edition_pdf/05_普通高中教科书·物理必修第二册.pdf" },
+    "PHY-ERR-1": { "title": "超级干货—高中物理189个易错点", "url": "https://zhuanlan.zhihu.com/p/302228698" },
+    "PHY-ERR-2": { "title": "高中物理必修一知识点总结/易错点归纳（高考网）", "url": "http://www.gaokao.com/e/20181217/5c178c43b0e33.shtml" },
+    "PHY-ERR-3": { "title": "高中物理力学部分十六个易错点", "url": "https://k.sina.cn/article_6352609483_17aa520cb00100mr3n.html" },
+    "PHY-ERR-4": { "title": "高中物理运动学图像全解", "url": "https://www.toutiao.com/article/7632307719088701987/" },
+
+    "CHEM-TOC-1": { "title": "2019新人教版高中化学全套目录（2必修+3选择性必修）", "url": "https://www.sina.cn/news/detail/5317459911381434.html" },
+    "CHEM-TOC-2": { "title": "人教版高中化学必修一(2019新版)电子课本目录", "url": "https://www.haoduoyun.cc/book/rjb/huaxue/ugbx1.shtml" },
+    "CHEM-TOC-3": { "title": "普通高中教科书·化学必修第二册（PDF）", "url": "https://litongjava.github.io/china_school_chemistry_pep_edition_pdf/04_普通高中教科书·化学必修_第二册.pdf" },
+    "CHEM-ERR-1": { "title": "高考化学：一轮复习的20个易错知识点（高考直通车）", "url": "https://app.gaokaozhitongche.com/newsfeatured/h/WP9xWJmR" },
+    "CHEM-ERR-2": { "title": "化学选择题易错知识点整合（化学自习室）", "url": "https://www.hxzxs.cn/view-19421-1.html" },
+    "CHEM-ERR-3": { "title": "高一化学必修一考点全梳理（学好网）", "url": "https://www.asxue.cn/gaoyi/344202.html" },
+
+    "BIO-TOC-1": { "title": "高中生物知识点——必修一（思维导图）", "url": "https://mm.edrawsoft.cn/template/345467" },
+    "BIO-ERR-1": { "title": "高中生物易错点汇总（搜狐，已全文阅读并按必修1章节筛选）", "url": "https://www.sohu.com/a/426832021_544612" },
+    "BIO-ERR-2": { "title": "高中生物必修一易错点汇总", "url": "https://zhuanlan.zhihu.com/p/356120410" },
+
+    "ENG-EXAM-1": { "title": "2026广东高考英语试卷评析（新高考全国一卷，含题型分值）", "url": "https://k.sina.com.cn/article_7857201856_1d45362c001906ixyu.html" },
+    "ENG-EXAM-2": { "title": "2026年高考全国一卷英语试题评析", "url": "https://www.6617.com/p_2729517202.html" },
+    "ENG-M-1": { "title": "高中英语七选五解题技巧（新东方网）", "url": "https://mtoutiao.xdf.cn/yingyu/201903/10889954.html" },
+    "ENG-M-2": { "title": "高中英语解题技巧合集：7选5+完形填空", "url": "https://m.sohu.com/a/875561169_121124318/" },
+    "ENG-W-1": { "title": "高考英语读后续写命题规律及备考建议（附评分标准）", "url": "https://www.sohu.com/a/1013569775_121107743" },
+    "ENG-W-2": { "title": "新高考英语读后续写命题与考评优化策略", "url": "https://www.fx361.com/page/2023/0711/22349721.shtml" },
+
+    "CHN-EXAM-1": { "title": "2025年新高考语文全国一卷试题试卷分析", "url": "https://www.jiaoyubao.cn/news/n195870.html" },
+    "CHN-M-1": { "title": "高一语文学习方法指导（高考网）", "url": "https://www.gaokao.com/e/20240903/66d6bdafb9f4b.shtml" },
+    "CHN-M-2": { "title": "高一语文学习方法解析（升学e网通）", "url": "https://www.ewt360.com/news/Detail/21155" },
+    "CHN-B-1": { "title": "《乡土中国》整本书阅读相关文章（中国社会科学网）", "url": "https://www.cssn.cn/skgz/bwyc/202310/t20231020_5691587.shtml" },
+
+    "HIS-TOC-1": { "title": "统编版中外历史纲要(上)课文目录（教习网）", "url": "https://www.51jiaoxi.com/ls/tb_b160247/?tag_id=31" },
+    "HIS-TOC-2": { "title": "中外历史纲要（上）知识清单（21世纪教育网）", "url": "https://zy.21cnjy.com/20810749" },
+    "HIS-M-1": { "title": "高考历史一轮复习方法", "url": "https://zhuanlan.zhihu.com/p/446345549" },
+    "HIS-M-2": { "title": "如何在高中历史课堂展开任务教学——以《中外历史纲要(上)》第一单元为例", "url": "https://www.hanspub.org/journal/paperinformation?paperid=61735" },
+
+    "POL-TOC-1": { "title": "普通高中思想政治统编教材详细介绍（澎湃新闻）", "url": "https://www.thepaper.cn/newsDetail_forward_4264608" },
+    "POL-TOC-2": { "title": "高一思想政治必修2 经济与社会(统编版)电子课本目录", "url": "https://www.dzskb.com/tbbgzszbx2.html" },
+    "POL-ERR-1": { "title": "统编教材必修2《经济与社会》易错易混点整理（搜狐，已全文阅读）", "url": "https://m.sohu.com/a/418578164_479543/" },
+    "POL-ERR-2": { "title": "高中政治四本必修易错易混点146条", "url": "https://zhuanlan.zhihu.com/p/520723592" }
+  }
+}
