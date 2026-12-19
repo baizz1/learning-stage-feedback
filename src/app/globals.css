@@ -1,0 +1,30 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  background: #f2f9ff;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: #16324f;
+  background: #f2f9ff;
+  font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: #c6e4fb;
+  color: #16324f;
+}
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
